@@ -2,9 +2,9 @@
   "supplier": "Viva Energy",
   "city": "Melbourne",
   "fuel": "Diesel",
-  "price_cpl": 216.01,
-  "published_date": "2026-12-29",
-  "checked_at": "2026-12-27T22:11:18.309497+00:00",
+  "price_cpl": 214.94,
+  "published_date": "2026-12-30",
+  "checked_at": "2026-12-29T01:48:57.170727+00:00",
   "source": "https://www.vivaenergy.com.au/quick-links/terminal-gate-pricing",
   "history": [
     {
@@ -122,6 +122,10 @@
     {
       "date": "2026-12-29",
       "price": 216.01
+    },
+    {
+      "date": "2026-12-30",
+      "price": 214.94
     }
   ]
 }
